@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encuesta | VELARSSI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="survey-container">
+
+        <!-- Envolvemos toda la encuesta en un <form> para capturar los datos -->
+        <form id="surveyForm">
+
+            <!-- Pantalla 1 -->
+            <section class="page active">
+                <h1>VELARSSI</h1>
+                <p class="intro">
+                    Estoy creando una nueva marca de joyería y tu opinión me ayudará a tomar decisiones importantes antes del lanzamiento.
+                </p>
+                <p class="intro">
+                    La encuesta es totalmente anónima (el nombre es opcional) y dura menos de 5 minutos.
+                </p>
+
+                <div class="question">
+                    <label for="finalName">
+                        ¿Cómo te llamas? <span>(Opcional)</span>
+                    </label>
+                    <input type="text" id="name" name="name" placeholder="Escribe tu nombre...">
+                </div>
+
+                <div class="question required">
+                    <h2>
+                        Al ver el nombre <strong>VELARSSI</strong>, ¿qué sensación te transmite?
+                    </h2>
+                    <p class="helper">
+                        Puedes seleccionar hasta 3 opciones.
+                    </p>
+                    <label><input type="checkbox" name="brand" value="Elegancia"> Elegancia</label>
+                    <label><input type="checkbox" name="brand" value="Lujo"> Lujo</label>
+                    <label><input type="checkbox" name="brand" value="Minimalismo"> Minimalismo</label>
+                    <label><input type="checkbox" name="brand" value="Modernidad"> Modernidad</label>
+                    <label><input type="checkbox" name="brand" value="Artesanía"> Artesanía</label>
+                    <label><input type="checkbox" name="brand" value="Exclusividad"> Exclusividad</label>
+                    <label><input type="checkbox" name="brand" value="Tienda de velas"> Tienda de velas</label>
+                    <label><input type="checkbox" name="brand" value="Valentino Rossi"> Valentino Rossi</label>
+                    <label><input type="checkbox" name="brand" value="Ninguna"> No me transmite ninguna sensación concreta</label>
+                </div>
+
+                <button type="button" class="next-btn">
+                    Siguiente →
+                </button>
+            </section>
+
+
+            <!-- Pantalla 2 -->
+            <section class="page">
+                <h2>Observa la siguiente joya</h2>
+                <p class="helper">
+                    Responde según tu primera impresión.
+                </p>
+                <img src="assets/anillo_plata_925_triple.jpg" alt="Joya VELARSSI" class="survey-image">
+
+                <div class="question required">
+                    <h3>¿Cuánto crees que cuesta esta joya en plata de ley?</h3>
+                    <label><input type="radio" name="price" value="<20"> Menos de 20 €</label>
+                    <label><input type="radio" name="price" value="20-35"> Entre 20 € y 35 €</label>
+                    <label><input type="radio" name="price" value="35-60"> Entre 35 € y 60 €</label>
+                    <label><input type="radio" name="price" value="60-100"> Entre 60 € y 100 €</label>
+                    <label><input type="radio" name="price" value="+100"> Más de 100 €</label>
+                </div>
+
+                <div class="question">
+                    <h3>Solo por su aspecto, ¿qué calidad percibes?</h3>
+                    <input type="range" min="1" max="10" value="5" id="quality" name="quality">
+                    <p>1 = Muy baja &nbsp;&nbsp;&nbsp; 10 = Muy alta</p>
+                </div>
+
+                <div class="question required">
+                    <h3>¿Te plantearías comprar esta joya?</h3>
+                    <label><input type="radio" name="buy" value="Si"> Sí</label>
+                    <label><input type="radio" name="buy" value="Quizá"> Quizá</label>
+                    <label><input type="radio" name="buy" value="No"> No</label>
+                </div>
+
+                <button type="button" class="next-btn">
+                    Siguiente →
+                </button>
+            </section>
+
+            <!-- Pantalla 2.5 -->
+            <section class="page">
+                <h2>Observa las siguientes joyas</h2>
+                <img src="assets/anillo_plata_espiral.jpg" alt="Joya VELARSSI" class="survey-image">
+                <img src="assets/anillo_plata_base_5mm.jpg" alt="Joya VELARSSI" class="survey-image">
+                <img src="assets/anillo_plata_textura_09.jpg" alt="Joya VELARSSI" class="survey-image">
+
+                <div class="question required">
+                    <h3>¿Cuál elegirías para tí?</h3>
+                    <label><input type="radio" name="eleccion3" value="1"> 1 </label>
+                    <label><input type="radio" name="eleccion3" value="2"> 2 </label>
+                    <label><input type="radio" name="eleccion3" value="3"> 3 </label>
+                    <label><input type="radio" name="eleccion3" value="4"> Ninguna</label>
+                </div>
+
+                <div class="question required">
+                    <h3>¿Y para regalar?</h3>
+                    <label><input type="radio" name="eleccion34" value="1"> 1 </label>
+                    <label><input type="radio" name="eleccion34" value="2"> 2 </label>
+                    <label><input type="radio" name="eleccion34" value="3"> 3 </label>
+                    <label><input type="radio" name="eleccion34" value="4"> Ninguna</label>
+                </div>
+
+                <button type="button" class="next-btn">
+                    Siguiente →
+                </button>
+            </section>
+
+
+            <!-- Pantalla 3 -->
+            <section class="page">
+                <h2>Packaging</h2>
+                <p class="helper">
+                    Imagina que recibes tu pedido con esta presentación.
+                </p>
+                <img src="assets/packaging.png" alt="Packaging VELARSSI" class="survey-image">
+
+                <div class="question required">
+                    <h3>¿Qué impresión te transmite este packaging?</h3>
+                    <label><input type="radio" name="packaging" value="Muy positiva"> Muy positiva</label>
+                    <label><input type="radio" name="packaging" value="Positiva"> Positiva</label>
+                    <label><input type="radio" name="packaging" value="Neutra"> Neutra</label>
+                    <label><input type="radio" name="packaging" value="Negativa"> Negativa</label>
+                    <label><input type="radio" name="packaging" value="Muy negativa"> Muy negativa</label>
+                </div>
+
+                <div class="question required">
+                    <h3>¿Qué importancia tiene para ti el packaging al comprar una joya?</h3>
+                    <label><input type="radio" name="importancePackaging" value="Muy importante"> Muy importante</label>
+                    <label><input type="radio" name="importancePackaging" value="Importante"> Importante</label>
+                    <label><input type="radio" name="importancePackaging" value="Poca importancia"> Poca importancia</label>
+                    <label><input type="radio" name="importancePackaging" value="Ninguna importancia"> Ninguna importancia</label>
+                </div>
+
+                <button type="button" class="next-btn">
+                    Siguiente →
+                </button>
+            </section>
+
+            <!-- Pantalla 4 -->
+            <section class="page">
+                <h2>Tus preferencias</h2>
+
+                <div class="question required">
+                    <h3>Cuando compras bisutería y/o joyería, ¿qué materiales comprarías?</h3>
+                    <p class="helper">Puedes seleccionar varias opciones.</p>
+                    <label><input type="checkbox" name="materials" value="Plata"> Plata de ley</label>
+                    <label><input type="checkbox" name="materials" value="Oro"> Oro</label>
+                    <label><input type="checkbox" name="materials" value="Acero"> Acero inoxidable</label>
+                    <label><input type="checkbox" name="materials" value="Latón"> Latón</label>
+                    <label><input type="checkbox" name="materials" value="Latón bañado en oro"> Latón bañado en oro</label>
+                    <label><input type="checkbox" name="materials" value="Plata bañada en oro"> Plata bañada en oro</label>
+                </div>
+
+                <div class="question required">
+                    <h3>¿Qué importancia tiene para ti que una joya esté hecha artesanalmente?</h3>
+                    <label><input type="radio" name="handmadeImportance" value="Muy importante"> Muy importante</label>
+                    <label><input type="radio" name="handmadeImportance" value="Importante"> Importante</label>
+                    <label><input type="radio" name="handmadeImportance" value="Me es indiferente"> Me es indiferente</label>
+                    <label><input type="radio" name="handmadeImportance" value="No influye"> No influye en mi compra</label>
+                </div>
+
+                <div class="question required">
+                    <h3>¿Estarías dispuesto/a a pagar un poco más por una joya hecha artesanalmente en España?</h3>
+                    <label><input type="radio" name="payMore" value="Sí"> Sí</label>
+                    <label><input type="radio" name="payMore" value="Depende"> Depende de la diferencia de precio</label>
+                    <label><input type="radio" name="payMore" value="No"> No</label>
+                </div>
+
+                <button type="button" class="next-btn">
+                    Siguiente →
+                </button>
+            </section>
+
+            <!-- Pantalla 5 -->
+            <section class="page">
+                <h2>Últimas preguntas</h2>
+
+                <div class="question">
+                    <h3>¿Cómo definirías en general "VELARSSI" con una o dos palabras?</h3> <span>(Opcional)</span>
+                    <input type="text" name="defineBrand" placeholder="Ejemplo: elegante, minimalista...">
+                </div>
+
+                <div class="question required">
+                    <h3>¿Qué aspecto valoras más al comprar una joya?</h3>
+                    <p class="helper">
+                        Puedes seleccionar hasta 3 opciones.
+                    </p>
+                    <label><input type="checkbox" name="valueMost" value="Diseño"> Diseño</label>
+                    <label><input type="checkbox" name="valueMost" value="Precio"> Precio</label>
+                    <label><input type="checkbox" name="valueMost" value="Calidad"> Calidad</label>
+                    <label><input type="checkbox" name="valueMost" value="Material"> Material</label>
+                    <label><input type="checkbox" name="valueMost" value="Marca"> Marca</label>
+                    <label><input type="checkbox" name="valueMost" value="Packaging"> Packaging</label>
+                    <label><input type="checkbox" name="valueMost" value="Artesanía"> Artesanía</label>
+                </div>
+
+                <div class="question">
+                    <h3>¿Qué mejorarías de VELARSSI?</h3> <span>(Opcional)</span>
+                    <textarea name="improve" rows="5" placeholder="Escribe aquí cualquier sugerencia..."></textarea>
+                </div>
+
+                <!-- Este es el único botón de envío real del formulario -->
+                <button type="submit" class="next-btn submit-btn">
+                    Enviar encuesta
+                </button>
+            </section>
+
+        </form>
+
+        <!-- Pantalla final (Mensaje de éxito / Gracias) -->
+        <section class="page" id="thank-you">
+            <div class="thank-you">
+                <img src="assets/logo.png" alt="VELARSSI" class="logo-final">
+                <h2>¡Muchas gracias!</h2>
+                <p class="intro">
+                    Has completado la encuesta correctamente.
+                </p>
+                <p class="intro">
+                    Tu opinión nos ayudará a crear una marca mejor desde el primer día.
+                </p>
+                <div class="discount-box">
+                    <h3>🎁 Regalo por participar</h3>
+                    <p>
+                        Como agradecimiento por tu ayuda, queremos ofrecerte un
+                        <strong>20% de descuento</strong>
+                        en tu primera compra.
+                    </p>
+                    <div class="coupon">
+                        FOUNDER20
+                    </div>
+                    <small>
+                        Válido durante el primer mes desde el lanzamiento.
+                    </small>
+                </div>
+                <div class="follow">
+                    <h3>Sigue el proyecto</h3>
+                    <p>🌐 www.velarssi.com</p>
+                    <p>
+                        <img src="assets/instagram.png" width="15px" height="15px" alt="instagram" class="instagram">
+                        @velarssi
+                    </p>
+                    <p class="follow-text">
+                        Allí anunciaremos el lanzamiento, nuevas colecciones, descuentos exclusivos y sorteos.
+                    </p>
+                </div>
+                <p class="final-message">
+                    Gracias por formar parte de este proyecto desde el principio.
+                </p>
+                <p class="signature">
+                    — Equipo VELARSSI —
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
